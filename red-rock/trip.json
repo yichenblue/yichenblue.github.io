@@ -1,0 +1,769 @@
+{
+  "title": "红岩之旅",
+  "sourceUrl": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+  "checked": "2026-11-18",
+  "days": [
+    {
+      "id": "d1",
+      "number": 1,
+      "date": "2026-12-29",
+      "label": "12/29",
+      "weekday": "周二",
+      "short": "抵达 Las Vegas",
+      "title": "抵达，驶向红岩",
+      "subtitle": "Las Vegas → La Verkin",
+      "color": "#ad6245",
+      "image": "assets/covers/d2.png",
+      "intro": "预计在 Las Vegas 当地时间 17:30 取车，随后前往已订的 La Verkin 住宿。12/29 入住、12/30 退房，次日上午驾车前往 Zion。",
+      "metricLabel": "至 La Verkin 的参考车程",
+      "metric": "以图上路段为准",
+      "metricNote": "纯驾驶时间；租车手续和途中停留另计",
+      "stay": "La Verkin",
+      "stayNote": "已预订 · 第 1 晚 / 共 1 晚",
+      "tip": "17:30 为预计取车时间。进入 Utah 后当地时间快 1 小时；租车手续、晚餐和休息需另外预留。",
+      "stops": [
+        {
+          "poi": "las-airport",
+          "title": "抵达拉斯维加斯",
+          "time": "航班待定",
+          "note": "落地、取行李后前往租车中心。",
+          "tag": ""
+        },
+        {
+          "poi": "rental-center",
+          "title": "取车",
+          "time": "预计 17:30",
+          "note": "Las Vegas 当地时间（PST）。办理租车手续，检查车辆后出发；实际驶离时间取决于取车进度。",
+          "tag": ""
+        },
+        {
+          "poi": "laverkin",
+          "title": "La Verkin 入住",
+          "time": "当晚",
+          "note": "305 West 110 North, La Verkin, UT 84745",
+          "tag": "已预订 · 1 晚"
+        }
+      ],
+      "stayPoi": "laverkin",
+      "rentalPickup": {
+        "time": "17:30",
+        "timeZone": "America/Los_Angeles",
+        "destinationTimeZone": "America/Denver",
+        "arrivalOffsetMinutes": 60,
+        "estimated": true
+      }
+    },
+    {
+      "id": "d2",
+      "number": 2,
+      "date": "2026-12-30",
+      "label": "12/30",
+      "weekday": "周三",
+      "short": "Zion Canyon",
+      "title": "走进 Zion 峡谷",
+      "subtitle": "La Verkin → Zion → Panguitch",
+      "color": "#477e79",
+      "image": "assets/covers/d2.png",
+      "intro": "从 La Verkin 退房后游览 Zion，傍晚沿 UT-9 向东、转 US-89 前往 Panguitch 一带的已订住宿。接下来连续住三晚。",
+      "guideEstimate": "1 小时 25–40 分",
+      "guideMinutes": [
+        85,
+        100
+      ],
+      "guideScope": "原图 Zion → Bryce；当前终点为 Panguitch 区域参考",
+      "stay": "Panguitch",
+      "stayNote": "已预订 · 第 1 晚 / 共 3 晚",
+      "tip": "假期主峡谷运行接驳。原图 16:30 转场，指已经回到车上开始驾驶；请为返程接驳留出时间。",
+      "stops": [
+        {
+          "poi": "laverkin",
+          "title": "从 La Verkin 退房出发",
+          "time": "早晨",
+          "note": "带行李前往 Zion，游览后直接去 Panguitch。",
+          "tag": ""
+        },
+        {
+          "poi": "zion-region",
+          "title": "Zion 国家公园",
+          "time": "白天",
+          "note": "首次入园请备好有效通票。主峡谷乘假日接驳，东侧 UT-9 自驾。",
+          "tag": ""
+        },
+        {
+          "poi": "bryce-base",
+          "title": "前往 Panguitch 入住",
+          "time": "原图 16:30 出发",
+          "note": "1200 East, Rear Basement Unit, Garfield County, UT 84759。完整定位待补充。",
+          "tag": "已预订 · 连住 3 晚"
+        }
+      ],
+      "stayPoi": "bryce-base",
+      "routeLocationNote": "已预订；所给地址缺少完整门牌号，地图与车程暂以 Panguitch 城镇参考点计算，最后一段到民宿另计。"
+    },
+    {
+      "id": "d3",
+      "number": 3,
+      "date": "2026-12-31",
+      "label": "12/31",
+      "weekday": "周四",
+      "short": "Bryce Canyon",
+      "title": "石柱林里的冬日",
+      "subtitle": "Panguitch ⇄ Bryce Canyon",
+      "color": "#ba7c38",
+      "image": "assets/covers/d3.png",
+      "intro": "从 Panguitch 一带的住宿往返 Bryce Canyon，以 Amphitheater 周边观景为主。具体步道依积雪与体力决定，住宿至园区的往返车程单独显示。",
+      "metricLabel": "当天节奏",
+      "metric": "园内观景",
+      "metricNote": "具体观景点与步道尚待选择",
+      "stay": "Panguitch",
+      "stayNote": "已预订 · 第 2 晚 / 共 3 晚",
+      "tip": "冬季部分步道和支路关闭。观景点与下到石柱林的徒步是不同安排，先按当天路况决定。",
+      "stops": [
+        {
+          "poi": "bryce-base",
+          "title": "从 Panguitch 住宿地出发",
+          "time": "早晨",
+          "note": "经 US-89、UT-12、UT-63 前往 Bryce Canyon；图上从城镇参考点起算。",
+          "tag": ""
+        },
+        {
+          "poi": "bryce-region",
+          "title": "Bryce 峡谷观景",
+          "time": "白天",
+          "note": "Sunrise、Sunset、Inspiration、Bryce Point 可对照选择。",
+          "tag": ""
+        },
+        {
+          "poi": "bryce-base",
+          "title": "返回 Panguitch 住宿地",
+          "time": "傍晚",
+          "note": "继续住同一处，晚间休息，次日仍从这里出发。",
+          "tag": ""
+        }
+      ],
+      "stayPoi": "bryce-base",
+      "routeLocationNote": "已预订；所给地址缺少完整门牌号，地图与车程暂以 Panguitch 城镇参考点计算，最后一段到民宿另计。"
+    },
+    {
+      "id": "d4",
+      "number": 4,
+      "date": "2027-01-01",
+      "label": "1/1",
+      "weekday": "周五",
+      "short": "Capitol Reef",
+      "title": "沿 UT-12，穿越红岩",
+      "subtitle": "Panguitch → Capitol Reef → Panguitch",
+      "color": "#a45b54",
+      "image": "assets/covers/d4.png",
+      "intro": "从 Panguitch 一带出发，当天返回同一住宿。去程沿 UT-12 经 Escalante、Boulder；回程保留原攻略的 UT-24、UT-62、UT-22、Johns Valley Road，再接 UT-12、US-89 返回 Panguitch。",
+      "guideEstimate": "4 小时 37 分",
+      "guideMinutes": [
+        277,
+        277
+      ],
+      "guideScope": "原图以 Bryce 为起终点的 225 英里环线；当前两端改至 Panguitch，园内仍另计",
+      "stay": "Panguitch",
+      "stayNote": "已预订 · 第 3 晚 / 共 3 晚",
+      "tip": "元旦游客中心关闭，户外游览另看路况。UT-12 高海拔路段先查雪况；核心景点精选短停，避免把候选全部塞进一天。",
+      "stops": [
+        {
+          "poi": "bryce-base",
+          "title": "从 Panguitch 出发",
+          "time": "建议早出发",
+          "note": "经 US-89 接 UT-12，再经 Tropic、Escalante、Boulder；城镇为途经点。",
+          "tag": ""
+        },
+        {
+          "poi": "capreef-region",
+          "title": "Capitol Reef 西入口",
+          "time": "主环线折返点",
+          "note": "主线在西入口折返。如继续往东游览 Fruita 或 Hickman Bridge，另加往返车程与停留。",
+          "tag": "园内为可选延伸"
+        },
+        {
+          "poi": "bryce-base",
+          "title": "经 Antimony 返回 Panguitch",
+          "time": "傍晚",
+          "note": "沿原景观道路返回，经 Johns Valley Road 接 UT-12、US-89，回到同一住宿。",
+          "tag": ""
+        }
+      ],
+      "stayPoi": "bryce-base",
+      "routeLocationNote": "已预订；所给地址缺少完整门牌号，地图与车程暂以 Panguitch 城镇参考点计算，最后一段到民宿另计。"
+    },
+    {
+      "id": "d5",
+      "number": 5,
+      "date": "2027-01-02",
+      "label": "1/2",
+      "weekday": "周六",
+      "short": "Horseshoe Bend",
+      "title": "湖光、马蹄湾与远方",
+      "subtitle": "Panguitch → Page → Tusayan",
+      "color": "#4e82a0",
+      "image": "assets/extras/horseshoe.jpg",
+      "intro": "早上从 Panguitch 一带退房，经 Page 看 Lake Powell 与 Horseshoe Bend，再经大峡谷东门前往已订的 Grand Canyon Hotel & Suites。湖景停靠为 Wahweap Overlook 岸上观景台。",
+      "guideEstimate": "5 小时 11 分",
+      "guideMinutes": [
+        311,
+        311
+      ],
+      "guideScope": "原图由 Bryce 出发；当前由 Panguitch 区域参考点出发，终点为 Tusayan 已订酒店",
+      "stay": "Tusayan",
+      "stayNote": "已预订 · 第 1 晚 / 共 2 晚",
+      "tip": "Wahweap 是岸上观景台。原路线经 Cameron 与 AZ-64 东门，出发前确认 Desert View Drive 的雪况与开放情况。",
+      "stops": [
+        {
+          "poi": "bryce-base",
+          "title": "从 Panguitch 退房，前往 Page",
+          "time": "早晨",
+          "note": "带上行李，沿 US-89 向南；民宿至城镇参考点的接入段待定位。",
+          "tag": ""
+        },
+        {
+          "poi": "wahweap-overlook",
+          "title": "Lake Powell 鲍威尔湖 · Wahweap Overlook",
+          "time": "建议 20–30 分钟",
+          "note": "岸上看湖、峡谷与大坝周边全景。",
+          "tag": "计划停靠",
+          "visitMinutes": [
+            20,
+            30
+          ]
+        },
+        {
+          "poi": "horseshoe-bend",
+          "title": "Horseshoe Bend 马蹄湾",
+          "time": "建议 60–90 分钟",
+          "note": "停车后步行往返约 2.4 公里。Page 市单收停车费，国家公园通票不适用。",
+          "tag": "计划停靠",
+          "visitMinutes": [
+            60,
+            90
+          ]
+        },
+        {
+          "poi": "tusayan",
+          "title": "Grand Canyon Hotel & Suites 入住",
+          "time": "下午至傍晚",
+          "note": "由 Cameron 经 AZ-64 东门入园，再到 226 Highway 64, Tusayan, AZ 86023, United States",
+          "tag": "已预订 · 连住 2 晚"
+        }
+      ],
+      "stayPoi": "tusayan",
+      "routeLocationNote": "已预订；所给地址缺少完整门牌号，地图与车程暂以 Panguitch 城镇参考点计算，最后一段到民宿另计。"
+    },
+    {
+      "id": "d6",
+      "number": 6,
+      "date": "2027-01-03",
+      "label": "1/3",
+      "weekday": "周日",
+      "short": "Grand Canyon South Rim",
+      "title": "在大峡谷南缘慢下来",
+      "subtitle": "Grand Canyon · South Rim",
+      "color": "#817597",
+      "image": "assets/covers/d6.png",
+      "intro": "留一整天欣赏南缘。观景台、沿缘散步与日落可以灵活组合，具体点位在地图中作为候选展示。",
+      "metricLabel": "当天节奏",
+      "metric": "南缘观景",
+      "metricNote": "原图 28 分钟只是一段入园接入车程",
+      "stay": "Tusayan",
+      "stayNote": "已预订 · 第 2 晚 / 共 2 晚",
+      "tip": "南缘全年开放，园内道路可能因冰雪临时关闭。日落观景点和返回停车场的步行时间一起安排。",
+      "stops": [
+        {
+          "poi": "tusayan",
+          "title": "从 Grand Canyon Hotel & Suites 出发",
+          "time": "早晨",
+          "note": "从已订酒店前往 South Rim 游客中心停车。",
+          "tag": ""
+        },
+        {
+          "poi": "grand-region",
+          "title": "南缘观景与散步",
+          "time": "白天",
+          "note": "对照 Mather、Yavapai、Village 和西侧观景候选。",
+          "tag": ""
+        },
+        {
+          "poi": "grand-region",
+          "title": "选择一个日落点",
+          "time": "傍晚",
+          "note": "根据天气、道路和返回车程决定，不默认下到峡谷。",
+          "tag": ""
+        },
+        {
+          "poi": "tusayan",
+          "title": "返回 Grand Canyon Hotel & Suites",
+          "time": "日落后",
+          "note": "继续住同一酒店，1/4 退房。",
+          "tag": ""
+        }
+      ],
+      "stayPoi": "tusayan"
+    },
+    {
+      "id": "d7",
+      "number": 7,
+      "date": "2027-01-04",
+      "label": "1/4",
+      "weekday": "周一",
+      "short": "Historic Route 66",
+      "title": "沿老 66 号公路归来",
+      "subtitle": "Tusayan → Historic Route 66 → Downtown Las Vegas",
+      "color": "#738657",
+      "image": "assets/extras/hackberry.jpg",
+      "intro": "告别大峡谷，沿老 66 号公路经过小镇与复古公路商店。穿过 Kingman 后前往拉斯维加斯。",
+      "guideEstimate": "4 小时 40 分",
+      "guideMinutes": [
+        280,
+        280
+      ],
+      "guideScope": "原图 287 英里、终点为 LAS 机场；当前终点为 Downtown 的 Main Street Station",
+      "stay": "Las Vegas",
+      "stayNote": "已预订 · 第 1 晚 / 共 2 晚",
+      "tip": "Seligman、Peach Springs、Hackberry、Kingman 保留老 66 走法，停留点可选。晚上入住 Downtown 的 Main Street Station。",
+      "stops": [
+        {
+          "poi": "tusayan",
+          "title": "从 Grand Canyon Hotel & Suites 退房",
+          "time": "早晨",
+          "note": "带上行李，先前往 Seligman。",
+          "tag": ""
+        },
+        {
+          "poi": "seligman",
+          "title": "Seligman → Peach Springs",
+          "time": "沿途",
+          "note": "驶入 Historic Route 66；可在 Seligman 老街或 Peach Springs 下车。",
+          "tag": "途经 · 下车可选"
+        },
+        {
+          "poi": "hackberry-general-store",
+          "title": "Hackberry → Kingman",
+          "time": "沿途",
+          "note": "经过 Hackberry 商店和 Kingman 老街，可按时间选择停车。",
+          "tag": "途经 · 下车可选"
+        },
+        {
+          "poi": "vegas-base",
+          "title": "Main Street Station 入住",
+          "time": "下午至傍晚",
+          "note": "200 N Main St, Las Vegas, NV 89101。进入 Nevada 后当地钟表拨慢 1 小时；CES 媒体日入住另留时间。",
+          "tag": "已预订 · 连住 2 晚"
+        }
+      ],
+      "stayPoi": "vegas-base"
+    },
+    {
+      "id": "d8",
+      "number": 8,
+      "date": "2027-01-05",
+      "label": "1/5",
+      "weekday": "周二",
+      "short": "Las Vegas",
+      "title": "把一天留给拉斯维加斯",
+      "subtitle": "Downtown Las Vegas · Main Street Station",
+      "color": "#a27e57",
+      "image": "assets/extras/bellagio.jpg",
+      "intro": "以已订的 Main Street Station 为基地游览 Las Vegas。酒店位于 Downtown，Fremont Street 与 Strip 景点分别查看；具体游览顺序仍可讨论。",
+      "metricLabel": "当天节奏",
+      "metric": "轻松城市游",
+      "metricNote": "景点为候选，尚未编排固定路线",
+      "stay": "Las Vegas",
+      "stayNote": "已预订 · 第 2 晚 / 共 2 晚",
+      "tip": "1/5 是 CES 第二个媒体日。百乐宫室内花园正在换展，今天可选湖畔喷泉。",
+      "stops": [
+        {
+          "poi": "vegas-base",
+          "title": "从 Main Street Station 出发",
+          "time": "自由安排",
+          "note": "从 Downtown 出发，按候选景点选择步行、驾车或打车。",
+          "tag": ""
+        },
+        {
+          "poi": "vegas-base",
+          "title": "Las Vegas 城内游览",
+          "time": "白天至晚上",
+          "note": "可选 Bellagio 喷泉、威尼斯人与 Fremont Street。百乐宫花园当日换展。",
+          "tag": ""
+        },
+        {
+          "poi": "vegas-base",
+          "title": "返回 Main Street Station",
+          "time": "当晚",
+          "note": "整理行李，核对次日航班和还车要求。",
+          "tag": ""
+        }
+      ],
+      "stayPoi": "vegas-base"
+    },
+    {
+      "id": "d9",
+      "number": 9,
+      "date": "2027-01-06",
+      "label": "1/6",
+      "weekday": "周三",
+      "short": "返程",
+      "title": "带着红岩的颜色回家",
+      "subtitle": "Las Vegas → Home",
+      "color": "#92907b",
+      "image": "assets/extras/las-terminal.webp",
+      "intro": "从 Downtown 的 Main Street Station 退房，按航班安排加油与还车，再乘租车中心接驳前往机场。航班和具体租车公司信息仍待确认。",
+      "metricLabel": "出发安排",
+      "metric": "按航班倒推",
+      "metricNote": "预留还车、接驳、托运与安检时间",
+      "stay": "返程",
+      "stayNote": "结束 8 晚行程",
+      "tip": "租车中心与航站楼是不同地点。图上接驳路段仅为道路参考，实际站点按租车公司与机场指引。",
+      "stops": [
+        {
+          "poi": "vegas-base",
+          "title": "Main Street Station 退房，前往还车点",
+          "time": "航班待定",
+          "note": "1/6 是 CES 展厅开放首日，10:00 开展。按航班、租车公司和当天市区交通倒推离店时间。",
+          "tag": ""
+        },
+        {
+          "poi": "rental-center",
+          "title": "租车中心还车",
+          "time": "提前预留",
+          "note": "以租车公司的还车地址与指引为准。",
+          "tag": ""
+        },
+        {
+          "poi": "las-airport",
+          "title": "接驳至机场，乘机返程",
+          "time": "航班待定",
+          "note": "确认航站楼后办理托运与安检。",
+          "tag": ""
+        }
+      ]
+    }
+  ],
+  "basePlaces": [
+    {
+      "id": "las-airport",
+      "name": "拉斯维加斯机场",
+      "en": "Harry Reid International Airport",
+      "lat": 36.085431,
+      "lng": -115.149948,
+      "days": [
+        "d1",
+        "d9"
+      ],
+      "category": "service",
+      "status": "planned",
+      "summary": "旅程的抵达与返程机场。",
+      "description": "航班时间与航站楼待确定；地图使用 T1 道路参考点，最终以机票和机场指引为准。",
+      "duration": "按当天安排",
+      "walking": "见具体活动",
+      "access": "以实际停车场或住宿位置为准。",
+      "winter": "出发前查看当日道路和天气信息。",
+      "navLat": 36.085431,
+      "navLng": -115.149948,
+      "image": "assets/extras/las-terminal.webp",
+      "imageCredit": "Ken Lund · CC BY-SA 2.0（缩放）",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:McCarran_International_Airport,_Las_Vegas,_Nevada_(17575064814)_(cropped,_T1_A-B-C).jpg",
+      "imageCaption": "Harry Reid 机场 T1 航站楼与停机坪，档案照片。实际航站楼以机票为准。",
+      "sourceUrl": "https://www.harryreidairport.com/",
+      "sourceLabel": "Harry Reid International Airport",
+      "checked": "2026-11-17",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "rental-center",
+      "name": "机场租车中心",
+      "en": "Harry Reid Rent-A-Car Center",
+      "lat": 36.060196,
+      "lng": -115.163803,
+      "days": [
+        "d1",
+        "d9"
+      ],
+      "category": "service",
+      "status": "planned",
+      "summary": "取车与还车的交通节点。",
+      "description": "12/29 预计在 Las Vegas 当地时间 17:30 取车。这是机场租车中心参考位置；如实际租车公司使用不同场站，应按订单地址更新。",
+      "duration": "按当天安排",
+      "walking": "见具体活动",
+      "access": "机场集中租车中心地址为 7135 Gilespie Street。T1 和 T3 均有接驳，独立场站请按租车订单前往。",
+      "winter": "出发前查看当日道路和天气信息。",
+      "navLat": 36.060196,
+      "navLng": -115.163803,
+      "image": "assets/extras/las-rental-shuttle.webp",
+      "imageCredit": "inazakira · CC BY-SA 2.0（缩放）",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Go_to_Rent_A_Car_Center_(5290042243).jpg",
+      "imageCaption": "T1 前往租车中心的接驳车，摄于 2010 年；现行站位以机场标识为准。",
+      "sourceUrl": "https://web.hriairport.com/rental-cars?menu=true",
+      "sourceLabel": "机场租车交通指引",
+      "checked": "2026-11-17",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    {
+      "id": "laverkin",
+      "name": "La Verkin",
+      "en": "La Verkin, Utah · 已订住宿",
+      "lat": 37.203157,
+      "lng": -113.277237,
+      "days": [
+        "d1",
+        "d2"
+      ],
+      "category": "base",
+      "status": "planned",
+      "summary": "12/29 入住、12/30 退房，共 1 晚。",
+      "description": "第一晚已确定住在 La Verkin。抵达 Las Vegas 取车后直接前往；次日退房、带行李游览 Zion，再前往 Panguitch 连住三晚。",
+      "duration": "12/29 入住 — 12/30 退房 · 1 晚",
+      "walking": "次日驾车前往 Zion",
+      "access": "305 West 110 North, La Verkin, UT 84745。详细入住方式和停车位置按房东通知。",
+      "winter": "出发前查看当日道路和天气信息。",
+      "navLat": 37.203157,
+      "navLng": -113.277237,
+      "image": "assets/covers/d2.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "周边游览区域景观示意，非已订住宿实景。",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=305+West+110+North%2C+La+Verkin%2C+UT+84745",
+      "sourceLabel": "住宿日期与地址：用户已确认；位置：公开地图及酒店资料",
+      "checked": "2026-11-23",
+      "address": "305 West 110 North, La Verkin, UT 84745",
+      "checkIn": "2026-12-29",
+      "checkOut": "2026-12-30",
+      "nights": 1,
+      "locationStatus": "confirmed",
+      "locationNote": "地址已确认；入住入口及停车按房东指引。",
+      "coordinateSource": "https://www.realie.ai/data/UT/WASHINGTON/LA-VERKIN/305-W-110-N/49053-0555618",
+      "booked": true,
+      "navLabel": "导航到已订住宿"
+    },
+    {
+      "id": "bryce-base",
+      "name": "Panguitch",
+      "en": "Garfield County, Utah · 已订住宿",
+      "lat": 37.82276,
+      "lng": -112.43576,
+      "days": [
+        "d2",
+        "d3",
+        "d4",
+        "d5"
+      ],
+      "category": "base",
+      "status": "planned",
+      "summary": "12/30 入住、1/2 退房，共 3 晚。完整门牌与定位待补充。",
+      "description": "已确认住宿地址按原文保留，邮编对应 Panguitch 一带。12/31 从这里往返 Bryce Canyon，1/1 游览 Capitol Reef 后返回，1/2 退房前往 Page。当前图钉仅表示城镇参考位置，不能作为民宿入口。",
+      "duration": "12/30 入住 — 01/02 退房 · 3 晚",
+      "walking": "到民宿最后一段待定位",
+      "access": "地址原文：1200 East, Rear Basement Unit, Garfield County, UT 84759。请补充完整门牌或房东定位；当前入口仅用于查找地址。",
+      "winter": "出发前查看当日道路和天气信息。",
+      "navLat": 37.82276,
+      "navLng": -112.43576,
+      "image": "assets/covers/d3.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "周边游览区域景观示意，非已订住宿实景。",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=1200+East%2C+Rear+Basement+Unit%2C+Garfield+County%2C+UT+84759",
+      "sourceLabel": "住宿日期与地址：用户已确认；位置：公开地图及酒店资料",
+      "checked": "2026-11-23",
+      "address": "1200 East, Rear Basement Unit, Garfield County, UT 84759",
+      "checkIn": "2026-12-30",
+      "checkOut": "2027-01-02",
+      "nights": 3,
+      "locationStatus": "approximate",
+      "locationNote": "已预订；所给地址缺少完整门牌号，地图与车程暂以 Panguitch 城镇参考点计算，最后一段到民宿另计。",
+      "coordinateSource": "https://www.geonames.org/5544525",
+      "booked": true,
+      "navLabel": "查找住宿地址（定位待确认）"
+    },
+    {
+      "id": "tusayan",
+      "name": "Grand Canyon Hotel & Suites",
+      "en": "Tusayan, Arizona",
+      "lat": 35.971317,
+      "lng": -112.128322,
+      "days": [
+        "d5",
+        "d6",
+        "d7"
+      ],
+      "category": "base",
+      "status": "planned",
+      "summary": "1/2 入住、1/4 退房，共 2 晚。",
+      "description": "已预订 Tusayan 的 Grand Canyon Hotel & Suites。1/2 经 Page 与大峡谷东门抵达；1/3 往返 Grand Canyon South Rim，1/4 退房后沿 Historic Route 66 前往 Las Vegas。",
+      "duration": "01/02 入住 — 01/04 退房 · 2 晚",
+      "walking": "驾车前往 South Rim",
+      "access": "226 Highway 64, Tusayan, AZ 86023, United States。导航至 Grand Canyon Hotel & Suites，入住与停车按酒店指引。",
+      "winter": "出发前查看当日道路和天气信息。",
+      "navLat": 35.971317,
+      "navLng": -112.128322,
+      "image": "assets/covers/d6.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "周边游览区域景观示意，非已订住宿实景。",
+      "sourceUrl": "https://www.grandcanyonhotelandsuites.com/",
+      "sourceLabel": "住宿日期与地址：用户已确认；位置：公开地图及酒店资料",
+      "checked": "2026-11-23",
+      "address": "226 Highway 64, Tusayan, AZ 86023, United States",
+      "checkIn": "2027-01-02",
+      "checkOut": "2027-01-04",
+      "nights": 2,
+      "locationStatus": "confirmed",
+      "locationNote": "酒店地址已确认；驾车入口与停车按酒店标识。",
+      "coordinateSource": "https://maps.roadtrippers.com/us/tusayan-az/accommodation/grand-canyon-hotel-suites-tusayan-az--0",
+      "booked": true,
+      "navLabel": "导航到已订住宿"
+    },
+    {
+      "id": "vegas-base",
+      "name": "Main Street Station",
+      "en": "Main Street Station Casino Brewery Hotel · Downtown Las Vegas",
+      "lat": 36.1737269,
+      "lng": -115.1454445,
+      "days": [
+        "d7",
+        "d8",
+        "d9"
+      ],
+      "category": "base",
+      "status": "planned",
+      "summary": "1/4 入住、1/6 退房，共 2 晚。",
+      "description": "已预订 Downtown Las Vegas 的 Main Street Station。1/4 沿 Historic Route 66 抵达后入住；1/5 以这里为城市游览基地，1/6 退房、加油并前往租车中心还车。",
+      "duration": "01/04 入住 — 01/06 退房 · 2 晚",
+      "walking": "Downtown 与 Strip 分别安排",
+      "access": "200 N Main St, Las Vegas, NV 89101。导航至 Main Street Station，实际停车场入口按酒店标识。",
+      "winter": "出发前查看当日道路和天气信息。",
+      "navLat": 36.1737269,
+      "navLng": -115.1454445,
+      "image": "assets/extras/fremont.jpg",
+      "imageCredit": "Las Vegas 城市照片，详见百乐宫卡片",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "Downtown 的 Fremont Street 周边景观示意，非 Main Street Station 酒店实景。",
+      "sourceUrl": "https://mainstreet.boydgaming.com/explore/directions",
+      "sourceLabel": "住宿日期与地址：用户已确认；位置：公开地图及酒店资料",
+      "checked": "2026-11-23",
+      "address": "200 N Main St, Las Vegas, NV 89101",
+      "checkIn": "2027-01-04",
+      "checkOut": "2027-01-06",
+      "nights": 2,
+      "locationStatus": "confirmed",
+      "locationNote": "酒店位于 Downtown Las Vegas；入住入口与停车按酒店指引。",
+      "coordinateSource": "https://mainstreet.boydgaming.com/explore/directions",
+      "booked": true,
+      "navLabel": "导航到已订住宿"
+    },
+    {
+      "id": "zion-region",
+      "name": "Zion 国家公园",
+      "en": "Zion National Park",
+      "lat": 37.2001074,
+      "lng": -112.9869151,
+      "days": [
+        "d2"
+      ],
+      "category": "region",
+      "status": "planned",
+      "summary": "高耸砂岩峡谷、谷底步道与东侧山景。",
+      "description": "原攻略安排一整天游览 Zion。地图主线落在游客中心停车区域，园内候选点分别标出；主峡谷接驳与 UT-9 自驾分开考虑。",
+      "duration": "白天游览",
+      "walking": "依所选步道而定",
+      "access": "自驾到游客中心附近停车，主峡谷使用假期接驳。东侧 UT-9 仍是前往 Bryce 的行车方向。",
+      "winter": "12/26–1/2 假期接驳首班 08:00；主峡谷在接驳运行期间限制普通私车。返程接驳与取车时间另计。",
+      "navLat": 37.2001074,
+      "navLng": -112.9869151,
+      "image": "assets/covers/d2.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "区域概览照片，非具体酒店或导航落点。",
+      "sourceUrl": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm",
+      "sourceLabel": "NPS · Zion 接驳",
+      "checked": "2026-11-17"
+    },
+    {
+      "id": "bryce-region",
+      "name": "Bryce Canyon 国家公园",
+      "en": "Bryce Canyon National Park",
+      "lat": 37.6403935,
+      "lng": -112.1695504,
+      "days": [
+        "d3"
+      ],
+      "category": "region",
+      "status": "planned",
+      "summary": "从峡谷边缘看密集的石柱林。",
+      "description": "原攻略为 Bryce 一日游。主线暂落到游客中心区域；核心观景点和短步道尚未全部确定，在地图中作为候选展示。",
+      "duration": "全天",
+      "walking": "观景与徒步分别选择",
+      "access": "以实际停车场或住宿位置为准。",
+      "winter": "冬季 Wall Street 及 Inspiration–Bryce Point 之间的 Rim Trail 段关闭。远端道路与其他步道状态需查看当日公告。",
+      "navLat": 37.6403935,
+      "navLng": -112.1695504,
+      "image": "assets/covers/d3.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "区域概览照片，非具体酒店或导航落点。",
+      "sourceUrl": "https://www.nps.gov/brca/planyourvisit/winter.htm",
+      "sourceLabel": "NPS · Bryce 冬季游览",
+      "checked": "2026-11-17"
+    },
+    {
+      "id": "capreef-region",
+      "name": "Capitol Reef 国家公园",
+      "en": "Capitol Reef · West Entrance",
+      "lat": 38.3258888,
+      "lng": -111.3562481,
+      "days": [
+        "d4"
+      ],
+      "category": "region",
+      "status": "planned",
+      "summary": "红色岩层、白色圆顶与 Waterpocket Fold 地质景观。",
+      "description": "当天主线按原图保留 UT-12 去、另一侧返回的环线。由于原图使用泛公园地标，道路在西入口参考点转折；Fruita、Scenic Drive 等园内游览路段需另行选定并计时。",
+      "duration": "核心区域半日候选",
+      "walking": "依所选景点而定",
+      "access": "从 Torrey 沿 UT-24 进入。导航到主环线的西入口折返点；去 Fruita 游客中心停车场请打开「Fruita 与城堡岩」。",
+      "winter": "1/1 游客中心关闭；室外游览与道路另看天气。Scenic Drive 与沿途支路可能因冰雪或泥泞关闭。",
+      "navLat": 38.3258888,
+      "navLng": -111.3562481,
+      "image": "assets/covers/d4.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "区域概览照片，非具体酒店或导航落点。",
+      "sourceUrl": "https://www.nps.gov/care/planyourvisit/hours.htm",
+      "sourceLabel": "NPS · Capitol Reef 开放时间",
+      "checked": "2026-11-17",
+      "navLabel": "导航到西入口参考点"
+    },
+    {
+      "id": "grand-region",
+      "name": "大峡谷南缘",
+      "en": "Grand Canyon · South Rim",
+      "lat": 36.0591118,
+      "lng": -112.1093343,
+      "days": [
+        "d6"
+      ],
+      "category": "region",
+      "status": "planned",
+      "summary": "在南缘观景台感受峡谷的尺度与光线。",
+      "description": "原攻略安排南缘一整天游览和日落。主线暂连接 Tusayan 与游客中心停车区，具体观景台和步行衔接在候选点中查看。",
+      "duration": "全天",
+      "walking": "沿缘散步候选",
+      "access": "到 Visitor Center 停车后步行前往 Mather 等观景点；其他区域按停车与道路规则安排。",
+      "winter": "南缘全年开放，但道路可能因冰雪临时关闭。Hermit Road 冬季私车规则仍以当日公告为准。",
+      "navLat": 36.0591118,
+      "navLng": -112.1093343,
+      "image": "assets/covers/d6.png",
+      "imageCredit": "原攻略配图 · 区域景观示意",
+      "imageSource": "https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0",
+      "imageCaption": "区域概览照片，非具体酒店或导航落点。",
+      "sourceUrl": "https://www.nps.gov/grca/planyourvisit/weather-condition.htm",
+      "sourceLabel": "NPS · 大峡谷道路状况",
+      "checked": "2026-11-17"
+    }
+  ],
+  "firstNight": "laverkin",
+  "lodgingConfirmed": true,
+  "lodgingUpdated": "2026-11-23"
+}

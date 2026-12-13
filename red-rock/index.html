@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="12月29日至1月6日，沿真实道路探索美西红岩环线。按日期查看行程、沿途景点与照片。">
+  <title>红岩之旅 · 美西冬日路线地图</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="map-audit.css?v=14">
+  <link rel="stylesheet" href="itinerary-audit.css?v=13">
+  <script defer src="vendor/leaflet.js"></script>
+  <script defer src="vendor/leaflet.markercluster.js"></script>
+  <script defer src="images.js?v=9"></script>
+  <script defer src="regions.js?v=9"></script>
+  <script defer src="overview-boundaries.js?v=14"></script>
+  <script defer src="reef-extension.js?v=9"></script>
+  <script defer src="route-layer.js?v=14"></script>
+  <script defer src="smooth-zoom.js?v=4"></script>
+  <script defer src="map-interface.js?v=14"></script>
+  <script defer src="atlas-browse.js?v=17"></script>
+  <script defer src="responsive-audit.js?v=9"></script>
+  <script defer src="itinerary-audit.js?v=18"></script>
+  <script defer src="offline-map.js"></script>
+  <script defer src="app.js?v=19"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="红岩之旅，返回全程">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ac5639"/><path d="M6 29 15 12l7 10 5-7 7 14H6Z" fill="#f8eee1"/><path d="m15 12 4 11-6-4" fill="#dca388"/><path d="M19 33c5-5-1-7 3-11" stroke="#ac5639" stroke-width="2.1" stroke-linecap="round"/><circle cx="30" cy="10" r="3" fill="#eab08f"/></svg>
+      <span><strong>红岩之旅</strong><small>THE WINTER ROAD ATLAS</small></span>
+    </a>
+    <div class="trip-heading"><span>美西红岩自然大环线</span><b>2026.12.29 — 2027.01.06</b></div>
+    <div class="header-actions">
+      <a class="text-button source-doc" href="https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0" target="_blank" rel="noopener noreferrer">原攻略 <span aria-hidden="true">↗</span></a>
+      <button class="icon-button" id="share-button" title="复制当前视图链接" aria-label="复制当前视图链接"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 13 4-4M8 15l-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m4 2 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 -1) scale(.9)"/></svg></button>
+      <button class="icon-button" id="about-button" title="地图说明与资料来源" aria-label="地图说明与资料来源"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.1"/></svg></button>
+    </div>
+  </header>
+  <nav class="date-nav" aria-label="按日期查看行程"><div id="date-tabs" class="date-tabs"></div></nav>
+  <main class="workspace">
+    <aside class="sidebar" id="sidebar" aria-label="每日行程">
+      <button id="mobile-sheet-toggle" class="mobile-sheet-toggle" aria-expanded="false" aria-label="展开当天行程"><span class="sheet-grip"></span><span id="mobile-sheet-title">九天红岩环线</span><span class="sheet-chevron">⌃</span></button>
+      <div id="sidebar-content" class="sidebar-content"><div class="loading-panel"><span class="spinner"></span><p>正在展开你的红岩地图…</p></div></div>
+    </aside>
+    <section class="map-shell" aria-label="行程互动地图">
+      <div id="map" role="region" aria-label="美西红岩旅行地图"></div>
+      <div id="atlas-labels" aria-label="地图地点名称"></div>
+      <div id="poi-preview" class="poi-preview" role="region" aria-label="景点快速预览" hidden></div>
+      <div class="map-topbar">
+        <div class="map-context" id="map-context"></div>
+        <div class="map-tools">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+            <input id="place-search" type="search" placeholder="搜索景点、城镇…" autocomplete="off" aria-label="搜索景点或城镇" aria-controls="search-results">
+            <div id="search-results" class="search-results" hidden></div>
+          </div>
+        </div>
+      </div>
+      <div class="map-filters" id="map-filters">
+        <button type="button" id="places-toggle" class="places-toggle" role="switch" aria-checked="false" aria-controls="place-filter-options">
+          <span class="switch-track" aria-hidden="true"></span>显示景点
+        </button>
+        <div id="place-filter-options" class="place-filter-options" role="group" aria-label="景点筛选" hidden>
+          <button class="filter-chip active" data-filter="all" aria-pressed="true">全部景点</button>
+          <button class="filter-chip" data-filter="planned" aria-pressed="false"><span class="tiny-dot solid"></span>攻略主线</button>
+          <button class="filter-chip" data-filter="optional" aria-pressed="false"><span class="tiny-dot outline"></span>周边可选</button>
+          <button class="filter-chip" data-filter="walk" aria-pressed="false">步道</button>
+        </div>
+      </div>
+      <div class="map-focus-controls" id="focus-controls" aria-label="当天地图取景" hidden><button data-view="day" class="active" aria-pressed="true">当天全程</button><button data-view="focus" aria-pressed="false">游览重点</button></div>
+      <div class="map-side-controls">
+        <button class="map-control" id="fit-button" aria-label="查看当天完整路线" title="查看当天完整路线"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/><circle cx="12" cy="12" r="3"/></svg></button>
+        <button class="map-control" id="zoom-in" aria-label="放大地图" title="放大">+</button>
+        <button class="map-control" id="zoom-out" aria-label="缩小地图" title="缩小">−</button>
+      </div>
+      <div class="map-legend" id="map-legend"></div>
+      <div id="map-notice" class="map-notice" hidden></div>
+      <div class="map-attribution"><span id="atlas-basemap-credit">简图 · Natural Earth</span> · © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors · <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener noreferrer">OSRM / FOSSGIS</a></div>
+    </section>
+    <section id="detail-drawer" class="detail-drawer" role="dialog" aria-modal="false" aria-labelledby="detail-title" hidden></section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="shared-road-dialog" class="shared-road-dialog" aria-labelledby="shared-road-title">
+    <header><h2 id="shared-road-title">选择要查看的日期</h2><button type="button" data-close-road aria-label="关闭日期选择">×</button></header>
+    <div id="shared-road-options"></div>
+  </dialog>
+  <dialog id="about-dialog" class="about-dialog">
+    <button class="icon-button modal-close" id="close-about" aria-label="关闭说明">×</button>
+    <span class="eyebrow">ABOUT THIS JOURNEY</span><h2>一份可以在地图上阅读的攻略</h2>
+    <p>点日期或道路查看当天路线。点地名框放大游览区域，点景点查看照片和资料。地图里的空心标记是可选景点，尚未全部排入当天行程。</p>
+    <div class="about-links"><a href="Red-Rock-Atlas-Offline.html" download="Red-Rock-Atlas-Offline.html">下载离线地图与行程</a></div><h3>地图与网络</h3><p>在线街道底图加载失败时，地图会自动使用内置简图，行程、路线和照片仍可查看。简图地形和水系取自 <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>，公路和局部街道取自<a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2025.html" target="_blank" rel="noopener noreferrer">美国人口普查局 2025 年 TIGER/Line</a>。</p>
+    <h3>路线与时间</h3><p>主线依据原攻略与已确认住宿整理，道路线条根据 OpenStreetMap 路网生成。参考车程不含停车、游览与休息，也不是实时交通预测。四处住宿均已预订，日期和地址见住宿卡。Panguitch 民宿所给地址尚缺精确门牌定位，D2–D5 暂以 Panguitch 区域参考点估算，接入住处的车程待确认；该住宿只提供地址查找。尚未确定的园内停靠仍以入口或游客中心作参考。</p>
+    <h3>公园边界、市界与游览范围</h3>
+    <p>Zion、Bryce 和 Capitol Reef 的绿色实线来自<a href="https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/2" target="_blank" rel="noopener noreferrer">美国国家公园管理局的公园边界数据</a>。Page 和 Las Vegas 的蓝灰色实线采用<a href="https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4" target="_blank" rel="noopener noreferrer">美国人口普查局 TIGERweb 2026 市界</a>。Las Vegas 市界内留出的地块由其他辖区管理。</p>
+    <p>总览上的棕色虚线标示大峡谷南缘本次行程的游览范围，含核心观景区和东侧的 Desert View。每日地图上的虚线区用于定位候选景点。<a href="https://www.nps.gov/grca/planyourvisit/maps.htm" target="_blank" rel="noopener noreferrer">查看 NPS 南缘地图</a></p>
+    <h3>冬季出行</h3><p>景点卡片附官方来源与核验日期。季节规则与临时路况分别说明；出发前请查看官方公告。页面里的具体时间使用当地时间。</p>
+    <h3>照片与资料</h3><p>景点照片取自 NPS、Wikimedia Commons 或原攻略，作者、许可和来源见各景点卡片。画面反映对应地点的景观，不能保证出行当天的积雪或天气。</p>
+    <div class="about-links"><a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">底图纠错</a><a href="https://docs.google.com/document/d/1sqJsgdNKWbiWW8l2OP7MAgKLhGIhn5169nSsfyBbYLQ/edit?tab=t.0" target="_blank" rel="noopener noreferrer">查看原攻略 ↗</a><a href="https://www.nps.gov/planyourvisit/alerts.htm" target="_blank" rel="noopener noreferrer">国家公园出行信息 ↗</a></div>
+  </dialog>
+  <noscript><div class="noscript-message">这张互动地图需要启用 JavaScript。你也可以直接打开顶部的原攻略。</div></noscript>
+</body>
+</html>

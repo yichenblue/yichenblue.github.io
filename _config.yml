@@ -284,6 +284,10 @@ defaults:
       author_profile: true
       share: true
 
+  - scope:
+      path: "red-rock"
+    values:
+      sitemap: false
 
 # Sass/SCSS
 sass:
